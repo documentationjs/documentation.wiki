@@ -1,11 +1,12 @@
 `documentationjs` is a documentation generator for API documentation.
 It uses a code scanner and supports structured documentation, so it follows
-in the tradition of tools like JavaDoc, [Natural Docs](http://www.naturaldocs.org/), and JSDoc. There are
+in the tradition of tools like JavaDoc, [Natural Docs](http://www.naturaldocs.org/), and [JSDoc](http://usejsdoc.org/). There are
 other camps of documentation generation, like literate documentation, which
 is less structured and more focused on understanding internal code structure.
 
 ## Full-Fledged JSDoc
 
+* http://usejsdoc.org/
 * https://github.com/yui/yuidoc
 * https://github.com/senchalabs/jsduck
 * https://github.com/esdoc/esdoc
