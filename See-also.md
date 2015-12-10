@@ -17,6 +17,11 @@ is less structured and more focused on understanding internal code structure.
 * http://nevir.github.io/groc/ (unmaintained)
 * http://jashkenas.github.io/docco/
 
+## Alternative Syntaxes
+
+* https://github.com/marijnh/getdocs
+* https://github.com/IvanSanchez/Leafdoc
+
 ## Standalone JSDoc Parsers
 
 * https://github.com/75lb/jsdoc-parse
