@@ -16,6 +16,10 @@ is less structured and more focused on understanding internal code structure.
 * http://nevir.github.io/groc/ (unmaintained)
 * http://jashkenas.github.io/docco/
 
+## JavaScript Syntax Extensions
+
+* https://github.com/ericelliott/rtype
+
 ## Alternative Syntaxes
 
 * https://github.com/marijnh/getdocs
