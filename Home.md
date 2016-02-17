@@ -11,3 +11,7 @@ Welcome to the documentation wiki!
 * [JSDoc miami theme ported to documentation.js](https://github.com/vickychijwani/documentation-theme-minami)
 
 [[See also]] other projects that are similar to documentation.js
+
+## FAQ
+
+* [Why does documentation.js un-transform source code after babelify?](https://github.com/documentationjs/documentation/issues/357)
