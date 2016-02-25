@@ -28,22 +28,25 @@ is less structured and more focused on understanding internal code structure.
 ## Standalone JSDoc Parsers
 
 * https://github.com/75lb/jsdoc-parse
+* https://github.com/jonschlinkert/parse-comments
 
 ## JSDoc to Markdown
 
 * https://github.com/75lb/dmd
 * https://github.com/jdalton/docdown
 * https://github.com/tmcw/doxme
-* https://github.com/assemble/verb
 * https://github.com/videojs/doc-generator
 * https://github.com/daliwali/docchi
 * https://github.com/aef-/hambruger
 * https://github.com/llafuente/docr
+* https://github.com/verbose/verb
+* https://github.com/jonschlinkert/js-comments
 
 # JSDoc Parse APIs
 
 * https://github.com/wkeese/js-doc-parse
 * https://github.com/Constellation/doctrine
+* https://github.com/jonschlinkert/parse-comments
 
 ## React
 
