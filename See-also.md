@@ -16,6 +16,14 @@ is less structured and more focused on understanding internal code structure.
 * http://nevir.github.io/groc/ (unmaintained)
 * http://jashkenas.github.io/docco/
 
+## Testing for the presence of documentation
+
+* [Inch CI](http://inch-ci.org/) measures the percentage of source code that is described by JSDoc comments
+
+## Testing documentation itself
+
+* [jsdoctest](https://github.com/yamadapc/jsdoctest) tests code examples in `@example` tags.
+
 ## JavaScript Syntax Extensions
 
 * https://github.com/ericelliott/rtype
