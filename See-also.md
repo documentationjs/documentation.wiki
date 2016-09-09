@@ -52,8 +52,9 @@ is less structured and more focused on understanding internal code structure.
 
 # JSDoc Parse APIs
 
+* https://github.com/eslint/doctrine - this is what documentation.js uses
+* https://github.com/hegemonic/catharsis - what jsdoc uses
 * https://github.com/wkeese/js-doc-parse
-* https://github.com/Constellation/doctrine
 * https://github.com/jonschlinkert/parse-comments
 
 ## React
