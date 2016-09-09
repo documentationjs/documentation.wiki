@@ -56,6 +56,7 @@ is less structured and more focused on understanding internal code structure.
 * https://github.com/hegemonic/catharsis - what jsdoc uses
 * https://github.com/wkeese/js-doc-parse
 * https://github.com/jonschlinkert/parse-comments
+* https://github.com/Kuniwak/jsdoctypeparser - used by jscs-jsdoc
 
 ## React
 
