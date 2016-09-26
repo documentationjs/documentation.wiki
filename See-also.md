@@ -61,3 +61,7 @@ is less structured and more focused on understanding internal code structure.
 ## React
 
 * https://github.com/reactjs/react-docgen
+
+## JSDoc to Flow / as Flow
+
+* https://github.com/Kegsay/flow-jsdoc
