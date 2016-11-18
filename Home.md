@@ -15,3 +15,4 @@ Welcome to the documentation wiki!
 ## FAQ
 
 * [Why does documentation.js un-transform source code after babelify?](https://github.com/documentationjs/documentation/issues/357)
+* [What other programming languages does documentation.js support and why?](https://github.com/documentationjs/documentation/issues/579#issuecomment-261558646)
