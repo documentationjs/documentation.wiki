@@ -1,4 +1,4 @@
-`documentationjs` is a documentation generator for API documentation.
+`documentation` is a documentation generator for API documentation.
 It uses a code scanner and supports structured documentation, so it follows
 in the tradition of tools like JavaDoc, [Natural Docs](http://www.naturaldocs.org/), and [JSDoc](http://usejsdoc.org/). There are
 other camps of documentation generation, like literate documentation, which
