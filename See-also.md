@@ -58,6 +58,10 @@ is less structured and more focused on understanding internal code structure.
 * https://github.com/jonschlinkert/parse-comments
 * https://github.com/Kuniwak/jsdoctypeparser - used by jscs-jsdoc
 
+## TypeScript
+
+* [typedoc](https://github.com/TypeStrong/typedoc)
+
 ## React
 
 * https://github.com/reactjs/react-docgen
