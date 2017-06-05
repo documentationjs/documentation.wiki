@@ -30,7 +30,8 @@ is less structured and more focused on understanding internal code structure.
 
 ## Alternative Syntaxes
 
-* **ngdoc** for Angular https://github.com/angular/angular.js/wiki/Writing-AngularJS-Documentation
+* **ngdoc** for Angular https://github.com/angular/angular.js/wiki/Writing-AngularJS-Documentation - parsed by [dgeni](https://github.com/angular/dgeni)
+* Google Clojure Compiler extensions https://github.com/google/closure-compiler/wiki/Annotating-JavaScript-for-the-Closure-Compiler
 * https://github.com/marijnh/getdocs
 * https://github.com/IvanSanchez/Leafdoc
 
