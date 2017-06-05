@@ -30,6 +30,7 @@ is less structured and more focused on understanding internal code structure.
 
 ## Alternative Syntaxes
 
+* **ngdoc** for Angular https://github.com/angular/angular.js/wiki/Writing-AngularJS-Documentation
 * https://github.com/marijnh/getdocs
 * https://github.com/IvanSanchez/Leafdoc
 
