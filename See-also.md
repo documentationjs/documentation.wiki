@@ -72,3 +72,7 @@ is less structured and more focused on understanding internal code structure.
 ## JSDoc to Flow / as Flow
 
 * https://github.com/Kegsay/flow-jsdoc
+
+## Mixed JSDoc & Narrative
+
+* [sphinx-js, JavaScript support for the Sphinx generator](https://hacks.mozilla.org/2017/07/introducing-sphinx-js-a-better-way-to-document-large-javascript-projects/)
