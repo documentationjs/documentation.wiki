@@ -11,6 +11,7 @@ is less structured and more focused on understanding internal code structure.
 * https://github.com/senchalabs/jsduck
 * https://github.com/esdoc/esdoc
 * https://pypi.python.org/pypi/sphinx-js/
+* https://github.com/dtao/autodoc
 
 ## Literate Style
 
