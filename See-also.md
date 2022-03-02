@@ -6,7 +6,6 @@ is less structured and more focused on understanding internal code structure.
 
 ## Full-Fledged JSDoc
 
-* http://usejsdoc.org/
 * https://github.com/yui/yuidoc
 * https://github.com/senchalabs/jsduck
 * https://github.com/esdoc/esdoc
